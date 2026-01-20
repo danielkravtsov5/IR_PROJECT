@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+
+# Databases
+*.db
+
+# Index / data files
+*.pickle
+*.pkl
+*.parquet
+*.bin
+*.idx
+postings_gcp/
+index_data/
+data/
+
+# Logs
+*.log
+nohup.out
+
+# OS
+.DS_Store
